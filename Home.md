@@ -1,4 +1,4 @@
-# Welcome to the Technical-Writer-Overview!
+# Herbert G.Sri Harsha- Technical-Writer!
 
 
 My experience in this corporate world taught me, how to build a strong relationship with all departments in an organization. I have the ability to work individually, within a team as well as cross-teams. I am confident in producing conventional documents on a timely basis.
